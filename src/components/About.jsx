@@ -3,43 +3,72 @@ import stackImage from '../assets/about/yusuf-avatar.png';
 import { aboutContent } from '../data/portfolioData';
 
 // Tech stack SVG icons rendered inline for crisp rendering
-const JavaIcon = () => (
+const CppIcon = () => (
   <div className="flex flex-col items-center gap-2">
-    <svg className="w-16 h-16 md:w-20 md:h-20" viewBox="0 0 128 128">
-      <path fill="#EA2D2E" d="M47.617 98.12c-19.192 5.362 11.677 16.439 36.115 5.969-4.003-1.556-6.874-3.391-6.874-3.391-10.897 5.163-31.934 2.759-25.932-2.097 4.501-3.631 0 0-3.309-.481zM65.856 86.36c-11.756 6.392-26.996 7.086-18.907 1.186 0 0-7.915 5.163-16.747 9.202 0 0-2.31 2.259 8.003 2.981 17.168 1.199 43.879-.749 45.026-8.065 0 0 1.243-3.178-17.375-5.304z"/>
-      <path fill="#EA2D2E" d="M83.528 71.122s5.58 5.784-6.154 10.372c-22.342 8.725-46.496.666-29.911-6.023 6.238-2.515 9.738-2.728 9.738-2.728s-3.397-2.4-11.715 2.103c-24.692 13.36 11.12 19.441 39.654 8.366 5.363-2.077 8.162-5.965 8.162-5.965-.001.001-9.774-6.125-9.774-6.125zM91.625 96.106c-.198.395-.461.781-.791 1.159 0 0 13.189-3.404 8.545-11.964-4.591-8.454-8.145-12.625 10.927-27.179 0 0-29.855 7.447-18.681 37.984z"/>
-      <path fill="#EA2D2E" d="M76.203 0s11.752 11.752-11.146 29.835c-18.359 14.499-4.187 22.754-.005 32.198-10.7-9.662-18.555-18.159-13.29-26.074C59.003 24.494 80.823 18.793 76.203 0zM66.414 113.085c21.023 1.345 53.358-.745 54.156-10.672 0 0-1.473 3.777-17.441 6.776-18.02 3.384-40.215 2.988-53.367.819 0 .001 2.695 2.228 16.652 3.077z"/>
+    <svg className="w-14 h-14 md:w-16 md:h-16" viewBox="0 0 128 128">
+      <path fill="#00599C" d="M117.5 33.5l-51.2-29.5c-1.4-.8-3.2-.8-4.6 0L10.5 33.5c-1.4.8-2.3 2.3-2.3 3.9v59.1c0 1.6.9 3.1 2.3 3.9l51.2 29.5c1.4.8 3.2.8 4.6 0l51.2-29.5c1.4-.8 2.3-2.3 2.3-3.9V37.4c0-1.6-.9-3.1-2.3-3.9z"/>
+      <path fill="#FFFFFF" d="M64 25.5c-21.3 0-38.5 17.2-38.5 38.5S42.7 102.5 64 102.5c15.7 0 29.3-9.4 35.3-22.9h-15.6c-4.4 6.7-11.9 11.2-20.4 11.2-13.7 0-24.8-11.1-24.8-24.8S49.6 41.2 63.3 41.2c8.5 0 16 4.5 20.4 11.2h15.6C93.3 34.9 79.7 25.5 64 25.5z"/>
+      <path fill="#FFFFFF" d="M78 57h6v4h-6v6h-4v-6h-6v-4h6v-6h4v6zm22 0h6v4h-6v6h-4v-6h-6v-4h6v-6h4v6z"/>
     </svg>
-    <span className="text-xs font-bold text-white/70 uppercase tracking-wider">Java</span>
+    <span className="text-xs font-bold text-white/90 uppercase tracking-wider">C++</span>
   </div>
 );
 
-const SpringBootIcon = () => (
+const PythonIcon = () => (
   <div className="flex flex-col items-center gap-2">
-    <svg className="w-16 h-16 md:w-20 md:h-20" viewBox="0 0 128 128">
-      <path fill="#6DB33F" d="M116.452 6.643a59.104 59.104 0 01-6.837 12.136A64.249 64.249 0 0064.205-.026C28.984-.026 0 28.958 0 64.179c0 35.22 28.984 64.205 64.205 64.205 35.221 0 64.179-28.985 64.179-64.205 0-10.632-2.624-20.672-7.26-29.508a59.03 59.03 0 01-4.672-8.028zm-53.478 99.75c-23.407 0-42.392-18.985-42.392-42.393 0-23.407 18.985-42.392 42.392-42.392 4.016 0 7.907.563 11.591 1.607l-4.756 8.229a34.498 34.498 0 00-6.835-.683c-19.152 0-34.673 15.521-34.673 34.673 0 19.153 15.521 34.674 34.673 34.674 12.322 0 23.146-6.443 29.29-16.146l7.621 4.397c-7.966 12.614-22.043 20.984-37.911 20.034z"/>
-      <path fill="#6DB33F" d="M96.118 56.392l-32.22 18.604-8.816-15.273 32.221-18.604z"/>
+    <svg className="w-14 h-14 md:w-16 md:h-16" viewBox="0 0 128 128">
+      <path fill="#3776AB" d="M62.6 3c-23.7 0-22.3 10.3-22.3 10.3l.1 10.7h22.7v3.2H31.8S14.2 25.2 14.2 49.3c0 24.1 15.3 23.2 15.3 23.2h9.1V59.7s-.5-15.3 15.1-15.3h25.7s14.4.2 14.4-14.1c0-14.3-11.9-14.3-11.9-14.3H78.8s.5-13 16.2-13z"/>
+      <path fill="#FFD43B" d="M65.4 125c23.7 0 22.3-10.3 22.3-10.3l-.1-10.7H64.9v-3.2h31.3s17.6 2 17.6-22.1c0-24.1-15.3-23.2-15.3-23.2h-9.1v12.8s.5 15.3-15.1 15.3H49s-14.4-.2-14.4 14.1c0 14.3 11.9 14.3 11.9 14.3h13.1s-.5 13-16.2 13z"/>
+      <circle cx="48.5" cy="17.5" r="4.2" fill="#FFF"/>
+      <circle cx="79.5" cy="110.5" r="4.2" fill="#FFF"/>
     </svg>
-    <span className="text-xs font-bold text-white/70 uppercase tracking-wider">Spring Boot</span>
+    <span className="text-xs font-bold text-white/90 uppercase tracking-wider">Python</span>
   </div>
 );
 
-const MernIcon = () => (
+const ReactIcon = () => (
   <div className="flex flex-col items-center gap-2">
-    <svg className="w-16 h-16 md:w-20 md:h-20" viewBox="0 0 128 128">
-      {/* Central React Atom */}
+    <svg className="w-14 h-14 md:w-16 md:h-16" viewBox="0 0 128 128">
       <g stroke="#00d8ff" strokeWidth="4.5" fill="none" transform="translate(10, 10)">
         <ellipse cx="54" cy="54" rx="16" ry="46" transform="rotate(30 54 54)" />
         <ellipse cx="54" cy="54" rx="16" ry="46" transform="rotate(90 54 54)" />
         <ellipse cx="54" cy="54" rx="16" ry="46" transform="rotate(150 54 54)" />
         <circle cx="54" cy="54" r="7" fill="#00d8ff" />
       </g>
-      {/* MongoDB Leaf overlap overlay in bottom left */}
-      <path fill="#439934" d="M36 84c-3-6-4-15 0-22 3 7 9 10 10 15 2 1.5 1 3-2 5l-8 2zm4-25c2 4 4 11 0 16-1-5-6-8-7-12-2-1-1-3 2-4l5 0z" opacity="0.9" />
-      {/* Node.js Hexagon in top right */}
-      <path fill="#339933" d="M98 32l-12-7-12 7v14l12 7 12-7V32zm-12 1.5l8 4.6v9.3l-8 4.6-8-4.6v-9.3l8-4.6z" opacity="0.9" />
     </svg>
-    <span className="text-xs font-bold text-white/70 uppercase tracking-wider">MERN Stack</span>
+    <span className="text-xs font-bold text-white/90 uppercase tracking-wider">React</span>
+  </div>
+);
+
+const NodeIcon = () => (
+  <div className="flex flex-col items-center gap-2">
+    <svg className="w-14 h-14 md:w-16 md:h-16" viewBox="0 0 128 128">
+      <path fill="#5FA04E" d="M64 8.5L14 37.4v57.8l50 28.9 50-28.9V37.4L64 8.5zm29.8 77.2L64 102.7 34.2 85.7V51.7L64 34.7l29.8 17v34z"/>
+      <path fill="#5FA04E" d="M64 45.7L43.8 57.3v23.3L64 92.3l20.2-11.7V57.3L64 45.7z"/>
+    </svg>
+    <span className="text-xs font-bold text-white/90 uppercase tracking-wider">Node.js</span>
+  </div>
+);
+
+const AiIcon = () => (
+  <div className="flex flex-col items-center gap-2">
+    <svg className="w-14 h-14 md:w-16 md:h-16" viewBox="0 0 128 128">
+      <circle cx="64" cy="64" r="54" fill="#111827" stroke="#A855F7" strokeWidth="4"/>
+      <path fill="none" stroke="#EC4899" strokeWidth="4" strokeLinecap="round" d="M40 64h48M64 40v48M48 48l32 32M80 48L48 80"/>
+      <circle cx="64" cy="64" r="14" fill="#A855F7"/>
+      <circle cx="64" cy="64" r="6" fill="#FFFFFF"/>
+    </svg>
+    <span className="text-xs font-bold text-white/90 uppercase tracking-wider">AI / ML</span>
+  </div>
+);
+
+const SpringBootIcon = () => (
+  <div className="flex flex-col items-center gap-2">
+    <svg className="w-14 h-14 md:w-16 md:h-16" viewBox="0 0 128 128">
+      <path fill="#6DB33F" d="M116.452 6.643a59.104 59.104 0 01-6.837 12.136A64.249 64.249 0 0064.205-.026C28.984-.026 0 28.958 0 64.179c0 35.22 28.984 64.205 64.205 64.205 35.221 0 64.179-28.985 64.179-64.205 0-10.632-2.624-20.672-7.26-29.508a59.03 59.03 0 01-4.672-8.028zm-53.478 99.75c-23.407 0-42.392-18.985-42.392-42.393 0-23.407 18.985-42.392 42.392-42.392 4.016 0 7.907.563 11.591 1.607l-4.756 8.229a34.498 34.498 0 00-6.835-.683c-19.152 0-34.673 15.521-34.673 34.673 0 19.153 15.521 34.674 34.673 34.674 12.322 0 23.146-6.443 29.29-16.146l7.621 4.397c-7.966 12.614-22.043 20.984-37.911 20.034z"/>
+      <path fill="#6DB33F" d="M96.118 56.392l-32.22 18.604-8.816-15.273 32.221-18.604z"/>
+    </svg>
+    <span className="text-xs font-bold text-white/90 uppercase tracking-wider">Spring Boot</span>
   </div>
 );
 
@@ -67,7 +96,7 @@ const About = () => {
               <div className="w-full aspect-[3/4] overflow-hidden rounded-xl bg-gray-800 border-2 border-transparent">
                 <img 
                   src={stackImage} 
-                  alt="Md Yusuf — Full Stack & Java Developer" 
+                  alt="Sehajpreet Kaur — Software Developer & ML Enthusiast" 
                   className="w-full h-full object-cover object-top"
                 />
               </div>
@@ -81,20 +110,29 @@ const About = () => {
           
           <h2 className="text-4xl md:text-5xl font-black text-black mb-4">{aboutContent.heading}</h2>
           <p 
-            className="text-lg font-bold mb-12 leading-relaxed max-w-3xl text-red-50"
+            className="text-lg font-bold mb-10 leading-relaxed max-w-3xl text-red-50"
             dangerouslySetInnerHTML={{ __html: aboutContent.bio }}
           />
 
-          {/* Horizontal Skills Row */}
-          <div className="flex items-center gap-10 mt-8">
-            <div data-aos="zoom-in" data-aos-delay="300" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
-              <JavaIcon />
+          {/* Horizontal Skills Icons Row */}
+          <div className="flex flex-wrap items-center gap-6 md:gap-8 mt-6">
+            <div data-aos="zoom-in" data-aos-delay="200" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
+              <CppIcon />
             </div>
-            <div data-aos="zoom-in" data-aos-delay="450" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
-              <SpringBootIcon />
+            <div data-aos="zoom-in" data-aos-delay="300" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
+              <PythonIcon />
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="400" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
+              <ReactIcon />
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="500" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
+              <NodeIcon />
             </div>
             <div data-aos="zoom-in" data-aos-delay="600" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
-              <MernIcon />
+              <AiIcon />
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="700" className="hover:scale-110 transition-transform duration-300 cursor-pointer drop-shadow-2xl">
+              <SpringBootIcon />
             </div>
           </div>
 

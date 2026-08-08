@@ -44,9 +44,9 @@ const Contact = () => {
       emailjsConfig.publicKey !== 'YOUR_EMAILJS_PUBLIC_KEY';
 
     if (!isConfigured) {
-      // EmailJS not configured — fallback to prefilled mailto
-      const mailtoLink = `mailto:${personalInfo.emails.primary}?subject=Portfolio Contact from ${firstName} ${lastName}&body=${encodeURIComponent(`From: ${firstName} ${lastName}\nEmail: ${email}\n\n${message}`)}`;
-      window.open(mailtoLink, '_blank');
+      // Direct mailto dispatch to 14ksehaj@gmail.com
+      const mailtoLink = `mailto:${personalInfo.emails.primary}?subject=Portfolio Inquiry from ${encodeURIComponent(firstName + ' ' + lastName)}&body=${encodeURIComponent(`Name: ${firstName} ${lastName}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
+      window.location.href = mailtoLink;
       setStatus('success');
       formRef.current.reset();
       setTimeout(() => setStatus('idle'), 3000);
